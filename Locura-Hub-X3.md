@@ -6,6 +6,6 @@
 - [ADDED] Option to change background color.
 - [ADDED] Option to change outline color.
 - [CHANGED] Cleaned up all the code
-- [REMOVED] multiple lines of code that wasn't needed
+- [REMOVED] Multiple lines of code that wasn't needed
 ## v1.0 (7/18/2023)
 - [MAJOR] **First release**.
